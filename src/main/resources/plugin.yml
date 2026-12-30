@@ -1,0 +1,16 @@
+name: VanillaEconomy
+version: 1.0
+main: ru.vanillahunt.eco.VanillaEconomy
+api-version: '1.21'
+softdepend: [PlaceholderAPI]
+commands:
+  bal:
+    description: Проверить баланс Крон
+    aliases: [balance, krona]
+  pay:
+    description: Перевести Кроны игроку
+  crystals:
+    description: Проверить баланс Кристаллов
+    aliases: [crystal]
+  eco:
+    description: Управление валютами (админ)
